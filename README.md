@@ -4,6 +4,12 @@ A hybrid analytics + RAG assistant for payslips: upload PDF payslips, get exact
 multi-month calculations (via Pandas), and ask natural-language questions
 about payslip line items (via a vector search RAG pipeline on ChromaDB).
 
+<img width="1827" height="955" alt="baseline" src="https://github.com/user-attachments/assets/fb5a691a-54c6-4487-b1f4-0367a0b2ee1c" />
+<img width="1317" height="958" alt="Screenshot From 2026-09-21 10-56-32" src="https://github.com/user-attachments/assets/d8682d7f-8d7c-430c-bae9-dfc6ea1a9a5a" />
+<img width="1830" height="955" alt="Screenshot From 2026-09-22 18-10-09" src="https://github.com/user-attachments/assets/b57103bb-caf7-4f60-a8ca-fd70341a4524" />
+<img width="1626" height="979" alt="Screenshot From 2026-12-05 23-28-19" src="https://github.com/user-attachments/assets/0b403f45-93e2-4a16-a54e-6ce32382530e" />
+
+
 ## Backend setup
 
 ```bash
